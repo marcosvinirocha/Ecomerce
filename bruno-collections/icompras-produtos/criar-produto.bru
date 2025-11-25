@@ -1,0 +1,18 @@
+meta {
+  name: criar-produto
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8081/produtos
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nome": "Mouse Xpto",
+    "valorUnitario": 80
+  }
+}

@@ -1,0 +1,15 @@
+meta {
+  name: upload
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8083/bucket
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  file: @file(/home/marcosvinicius/Imagens/Capturas de tela/Captura de tela de 2025-11-23 12-08-32.png)
+}

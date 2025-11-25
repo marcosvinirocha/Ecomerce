@@ -1,0 +1,23 @@
+meta {
+  name: criar-cliente
+  type: http
+  seq: 1
+}
+
+post {
+  url: localhost:8082/clientes
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nome": "Carlos",
+    "cpf": "01234567890",
+    "logradouro": "rua 3",
+    "numero": "10",
+    "bairro": "flores azuis",
+    "email": "Carlos@teste.com",
+    "telefone": "21988885539"
+  }
+}

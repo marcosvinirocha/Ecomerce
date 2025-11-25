@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Icompras-produtos",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

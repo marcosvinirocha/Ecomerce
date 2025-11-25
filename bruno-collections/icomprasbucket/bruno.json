@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "icompras.bucket",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

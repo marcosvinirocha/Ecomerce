@@ -1,0 +1,24 @@
+meta {
+  name: webhook-pedidos
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8080/pedidos/callback-pagamentos
+  body: json
+  auth: none
+}
+
+headers {
+  apiKey: 46545465465465465465465
+}
+
+body:json {
+  {
+    "codigo": 7,
+    "chavePagamento": "70c63223-ba5c-4d70-af88-5f0b7f50cc47",
+    "status": true,
+    "observacoes": ""
+  }
+}
